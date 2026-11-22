@@ -52,6 +52,7 @@ HEAD_CLOSE = """</head>
 # website-build repo).
 TAIL = """
 <script src="https://alozanoroble.github.io/banner.js" defer></script>
+<script data-goatcounter="https://alozanoroble.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
 """
